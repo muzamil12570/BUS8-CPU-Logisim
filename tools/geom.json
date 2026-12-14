@@ -1,0 +1,3768 @@
+{
+"[\"wiring\", \"Splitter\", [[\"appear\", \"left\"], [\"bit0\", \"0\"], [\"bit1\", \"1\"], [\"bit2\", \"2\"], [\"bit3\", \"3\"], [\"bit4\", \"4\"], [\"bit5\", \"5\"], [\"bit6\", \"6\"], [\"bit7\", \"7\"], [\"facing\", \"east\"], [\"fanout\", \"8\"], [\"incoming\", \"8\"], [\"spacing\", \"2\"]]]": {
+"ends": [
+[
+0,
+0,
+8,
+"io",
+0,
+""
+],
+[
+20,
+-150,
+1,
+"io",
+1,
+""
+],
+[
+20,
+-130,
+1,
+"io",
+2,
+""
+],
+[
+20,
+-110,
+1,
+"io",
+3,
+""
+],
+[
+20,
+-90,
+1,
+"io",
+4,
+""
+],
+[
+20,
+-70,
+1,
+"io",
+5,
+""
+],
+[
+20,
+-50,
+1,
+"io",
+6,
+""
+],
+[
+20,
+-30,
+1,
+"io",
+7,
+""
+],
+[
+20,
+-10,
+1,
+"io",
+8,
+""
+]
+],
+"bounds": [
+0,
+-150,
+21,
+151
+]
+},
+"[\"wiring\", \"Splitter\", [[\"appear\", \"left\"], [\"bit0\", \"0\"], [\"bit1\", \"1\"], [\"bit10\", \"10\"], [\"bit11\", \"11\"], [\"bit12\", \"12\"], [\"bit13\", \"13\"], [\"bit14\", \"14\"], [\"bit15\", \"15\"], [\"bit16\", \"16\"], [\"bit2\", \"2\"], [\"bit3\", \"3\"], [\"bit4\", \"4\"], [\"bit5\", \"5\"], [\"bit6\", \"6\"], [\"bit7\", \"7\"], [\"bit8\", \"8\"], [\"bit9\", \"9\"], [\"facing\", \"east\"], [\"fanout\", \"17\"], [\"incoming\", \"17\"], [\"spacing\", \"2\"]]]": {
+"ends": [
+[
+0,
+0,
+17,
+"io",
+0,
+""
+],
+[
+20,
+-330,
+1,
+"io",
+1,
+""
+],
+[
+20,
+-310,
+1,
+"io",
+2,
+""
+],
+[
+20,
+-290,
+1,
+"io",
+3,
+""
+],
+[
+20,
+-270,
+1,
+"io",
+4,
+""
+],
+[
+20,
+-250,
+1,
+"io",
+5,
+""
+],
+[
+20,
+-230,
+1,
+"io",
+6,
+""
+],
+[
+20,
+-210,
+1,
+"io",
+7,
+""
+],
+[
+20,
+-190,
+1,
+"io",
+8,
+""
+],
+[
+20,
+-170,
+1,
+"io",
+9,
+""
+],
+[
+20,
+-150,
+1,
+"io",
+10,
+""
+],
+[
+20,
+-130,
+1,
+"io",
+11,
+""
+],
+[
+20,
+-110,
+1,
+"io",
+12,
+""
+],
+[
+20,
+-90,
+1,
+"io",
+13,
+""
+],
+[
+20,
+-70,
+1,
+"io",
+14,
+""
+],
+[
+20,
+-50,
+1,
+"io",
+15,
+""
+],
+[
+20,
+-30,
+1,
+"io",
+16,
+""
+],
+[
+20,
+-10,
+1,
+"io",
+17,
+""
+]
+],
+"bounds": [
+0,
+-330,
+21,
+331
+]
+},
+"[\"wiring\", \"Splitter\", [[\"appear\", \"left\"], [\"bit0\", \"0\"], [\"bit1\", \"1\"], [\"bit2\", \"2\"], [\"bit3\", \"3\"], [\"bit4\", \"4\"], [\"bit5\", \"5\"], [\"bit6\", \"6\"], [\"bit7\", \"7\"], [\"facing\", \"west\"], [\"fanout\", \"8\"], [\"incoming\", \"8\"], [\"spacing\", \"2\"]]]": {
+"ends": [
+[
+0,
+0,
+8,
+"io",
+0,
+""
+],
+[
+-20,
+10,
+1,
+"io",
+1,
+""
+],
+[
+-20,
+30,
+1,
+"io",
+2,
+""
+],
+[
+-20,
+50,
+1,
+"io",
+3,
+""
+],
+[
+-20,
+70,
+1,
+"io",
+4,
+""
+],
+[
+-20,
+90,
+1,
+"io",
+5,
+""
+],
+[
+-20,
+110,
+1,
+"io",
+6,
+""
+],
+[
+-20,
+130,
+1,
+"io",
+7,
+""
+],
+[
+-20,
+150,
+1,
+"io",
+8,
+""
+]
+],
+"bounds": [
+-20,
+0,
+21,
+151
+]
+},
+"[\"wiring\", \"Splitter\", [[\"appear\", \"left\"], [\"bit0\", \"0\"], [\"bit1\", \"1\"], [\"bit10\", \"10\"], [\"bit11\", \"11\"], [\"bit12\", \"12\"], [\"bit13\", \"13\"], [\"bit14\", \"14\"], [\"bit15\", \"15\"], [\"bit16\", \"16\"], [\"bit2\", \"2\"], [\"bit3\", \"3\"], [\"bit4\", \"4\"], [\"bit5\", \"5\"], [\"bit6\", \"6\"], [\"bit7\", \"7\"], [\"bit8\", \"8\"], [\"bit9\", \"9\"], [\"facing\", \"west\"], [\"fanout\", \"17\"], [\"incoming\", \"17\"], [\"spacing\", \"2\"]]]": {
+"ends": [
+[
+0,
+0,
+17,
+"io",
+0,
+""
+],
+[
+-20,
+10,
+1,
+"io",
+1,
+""
+],
+[
+-20,
+30,
+1,
+"io",
+2,
+""
+],
+[
+-20,
+50,
+1,
+"io",
+3,
+""
+],
+[
+-20,
+70,
+1,
+"io",
+4,
+""
+],
+[
+-20,
+90,
+1,
+"io",
+5,
+""
+],
+[
+-20,
+110,
+1,
+"io",
+6,
+""
+],
+[
+-20,
+130,
+1,
+"io",
+7,
+""
+],
+[
+-20,
+150,
+1,
+"io",
+8,
+""
+],
+[
+-20,
+170,
+1,
+"io",
+9,
+""
+],
+[
+-20,
+190,
+1,
+"io",
+10,
+""
+],
+[
+-20,
+210,
+1,
+"io",
+11,
+""
+],
+[
+-20,
+230,
+1,
+"io",
+12,
+""
+],
+[
+-20,
+250,
+1,
+"io",
+13,
+""
+],
+[
+-20,
+270,
+1,
+"io",
+14,
+""
+],
+[
+-20,
+290,
+1,
+"io",
+15,
+""
+],
+[
+-20,
+310,
+1,
+"io",
+16,
+""
+],
+[
+-20,
+330,
+1,
+"io",
+17,
+""
+]
+],
+"bounds": [
+-20,
+0,
+21,
+331
+]
+},
+"[\"wiring\", \"Splitter\", [[\"appear\", \"left\"], [\"bit0\", \"0\"], [\"bit1\", \"1\"], [\"facing\", \"west\"], [\"fanout\", \"2\"], [\"incoming\", \"2\"], [\"spacing\", \"2\"]]]": {
+"ends": [
+[
+0,
+0,
+2,
+"io",
+0,
+""
+],
+[
+-20,
+10,
+1,
+"io",
+1,
+""
+],
+[
+-20,
+30,
+1,
+"io",
+2,
+""
+]
+],
+"bounds": [
+-20,
+0,
+21,
+31
+]
+},
+"[\"plexers\", \"Decoder\", [[\"enable\", \"false\"], [\"select\", \"3\"]]]": {
+"ends": [
+[
+20,
+-80,
+1,
+"out",
+0,
+"Output 0"
+],
+[
+20,
+-70,
+1,
+"out",
+1,
+"Output 1"
+],
+[
+20,
+-60,
+1,
+"out",
+2,
+"Output 2"
+],
+[
+20,
+-50,
+1,
+"out",
+3,
+"Output 3"
+],
+[
+20,
+-40,
+1,
+"out",
+4,
+"Output 4"
+],
+[
+20,
+-30,
+1,
+"out",
+5,
+"Output 5"
+],
+[
+20,
+-20,
+1,
+"out",
+6,
+"Output 6"
+],
+[
+20,
+-10,
+1,
+"out",
+7,
+"Output 7"
+],
+[
+0,
+0,
+3,
+"in",
+8,
+"Select: identifies which output is 1"
+]
+],
+"bounds": [
+-20,
+-90,
+40,
+100
+]
+},
+"[\"gates\", \"Controlled Buffer\", [[\"facing\", \"west\"], [\"width\", \"8\"]]]": {
+"ends": [
+[
+0,
+0,
+8,
+"out",
+0,
+"null"
+],
+[
+20,
+0,
+8,
+"in",
+1,
+"null"
+],
+[
+10,
+-10,
+1,
+"in",
+2,
+"null"
+]
+],
+"bounds": [
+0,
+-10,
+20,
+20
+]
+},
+"[\"gates\", \"Controlled Buffer\", [[\"control\", \"left\"], [\"facing\", \"east\"], [\"width\", \"8\"]]]": {
+"ends": [
+[
+0,
+0,
+8,
+"out",
+0,
+"null"
+],
+[
+-20,
+0,
+8,
+"in",
+1,
+"null"
+],
+[
+-10,
+-10,
+1,
+"in",
+2,
+"null"
+]
+],
+"bounds": [
+-20,
+-10,
+20,
+20
+]
+},
+"[\"memory\", \"Register\", [[\"appearance\", \"logisim_evolution\"], [\"width\", \"8\"]]]": {
+"ends": [
+[
+60,
+30,
+8,
+"out",
+0,
+"Output: register's current value"
+],
+[
+0,
+30,
+8,
+"in",
+1,
+"Data: value stored on clock trigger"
+],
+[
+0,
+70,
+1,
+"in",
+2,
+"Clock: value updates on trigger"
+],
+[
+30,
+90,
+1,
+"in",
+3,
+"Clear: When 1, pin value to 0 asynchronously"
+],
+[
+0,
+50,
+1,
+"in",
+4,
+"Enable: When 0, clock triggers are ineffective"
+]
+],
+"bounds": [
+0,
+0,
+60,
+90
+]
+},
+"[\"memory\", \"Register\", [[\"appearance\", \"logisim_evolution\"], [\"width\", \"3\"]]]": {
+"ends": [
+[
+60,
+30,
+3,
+"out",
+0,
+"Output: register's current value"
+],
+[
+0,
+30,
+3,
+"in",
+1,
+"Data: value stored on clock trigger"
+],
+[
+0,
+70,
+1,
+"in",
+2,
+"Clock: value updates on trigger"
+],
+[
+30,
+90,
+1,
+"in",
+3,
+"Clear: When 1, pin value to 0 asynchronously"
+],
+[
+0,
+50,
+1,
+"in",
+4,
+"Enable: When 0, clock triggers are ineffective"
+]
+],
+"bounds": [
+0,
+0,
+60,
+90
+]
+},
+"[\"memory\", \"Counter\", [[\"appearance\", \"logisim_evolution\"], [\"max\", \"0xffff\"], [\"width\", \"16\"]]]": {
+"ends": [
+[
+200,
+110,
+16,
+"out",
+0,
+"Output: current value of counter"
+],
+[
+0,
+110,
+16,
+"in",
+1,
+"Data: value to load into counter"
+],
+[
+0,
+80,
+1,
+"in",
+2,
+"Clock: value may update on trigger"
+],
+[
+0,
+20,
+1,
+"in",
+3,
+"Clear: when 1, resets to 0 asynchronously"
+],
+[
+0,
+30,
+1,
+"in",
+4,
+"Load: when 1, loads from data input"
+],
+[
+0,
+50,
+1,
+"in",
+5,
+"Up Down: when 1, counter increments, when 0, counter decrements"
+],
+[
+0,
+70,
+1,
+"in",
+6,
+"Enable: when 1, counter increments or decrements"
+],
+[
+200,
+50,
+1,
+"out",
+7,
+"Carry: is 1 when value reaches maximum (minimum if decrementing)"
+]
+],
+"bounds": [
+0,
+0,
+200,
+430
+]
+},
+"[\"io\", \"Hex Digit Display\", []]": {
+"ends": [
+[
+0,
+0,
+4,
+"in",
+0,
+"Data: nibble to display in hex"
+],
+[
+20,
+0,
+1,
+"in",
+1,
+"DecimalPoint: lights the decimal point"
+]
+],
+"bounds": [
+-15,
+-60,
+40,
+60
+]
+},
+"[\"wiring\", \"Probe\", [[\"facing\", \"west\"]]]": {
+"ends": [
+[
+0,
+0,
+0,
+"in",
+0,
+"null"
+]
+],
+"bounds": [
+0,
+-10,
+20,
+20
+]
+},
+"[\"wiring\", \"Probe\", [[\"facing\", \"north\"]]]": {
+"ends": [
+[
+0,
+0,
+0,
+"in",
+0,
+"null"
+]
+],
+"bounds": [
+-10,
+0,
+20,
+20
+]
+},
+"[\"wiring\", \"Pin\", [[\"facing\", \"west\"], [\"output\", \"true\"], [\"width\", \"8\"]]]": {
+"ends": [
+[
+0,
+0,
+8,
+"in",
+0,
+"Add an output pin"
+]
+],
+"bounds": [
+0,
+-10,
+80,
+20
+]
+},
+"[\"wiring\", \"Clock\", [[\"facing\", \"east\"]]]": {
+"ends": [
+[
+0,
+0,
+1,
+"out",
+0,
+"null"
+]
+],
+"bounds": [
+-20,
+-10,
+20,
+20
+]
+},
+"[\"io\", \"Button\", [[\"facing\", \"east\"]]]": {
+"ends": [
+[
+0,
+0,
+1,
+"out",
+0,
+"null"
+]
+],
+"bounds": [
+-20,
+-10,
+20,
+20
+]
+},
+"[\"io\", \"LED\", [[\"facing\", \"west\"]]]": {
+"ends": [
+[
+0,
+0,
+1,
+"in",
+0,
+"null"
+]
+],
+"bounds": [
+0,
+-10,
+20,
+20
+]
+},
+"[\"io\", \"LED\", [[\"facing\", \"north\"]]]": {
+"ends": [
+[
+0,
+0,
+1,
+"in",
+0,
+"null"
+]
+],
+"bounds": [
+-10,
+0,
+20,
+20
+]
+},
+"[\"wiring\", \"Pin\", [[\"facing\", \"east\"], [\"output\", \"false\"], [\"width\", \"8\"]]]": {
+"ends": [
+[
+0,
+0,
+8,
+"out",
+0,
+"Add an input pin"
+]
+],
+"bounds": [
+-80,
+-10,
+80,
+20
+]
+},
+"[\"wiring\", \"Tunnel\", [[\"facing\", \"west\"], [\"width\", \"8\"]]]": {
+"ends": [
+[
+0,
+0,
+8,
+"io",
+0,
+"null"
+]
+],
+"bounds": [
+0,
+-11,
+18,
+22
+]
+},
+"[\"wiring\", \"Pin\", [[\"facing\", \"east\"], [\"output\", \"false\"], [\"width\", \"1\"]]]": {
+"ends": [
+[
+0,
+0,
+1,
+"out",
+0,
+"Add an input pin"
+]
+],
+"bounds": [
+-20,
+-10,
+20,
+20
+]
+},
+"[\"wiring\", \"Tunnel\", [[\"facing\", \"west\"], [\"width\", \"1\"]]]": {
+"ends": [
+[
+0,
+0,
+1,
+"io",
+0,
+"null"
+]
+],
+"bounds": [
+0,
+-11,
+18,
+22
+]
+},
+"[\"wiring\", \"Tunnel\", [[\"facing\", \"east\"], [\"width\", \"8\"]]]": {
+"ends": [
+[
+0,
+0,
+8,
+"io",
+0,
+"null"
+]
+],
+"bounds": [
+-18,
+-11,
+19,
+22
+]
+},
+"[\"wiring\", \"Pin\", [[\"facing\", \"west\"], [\"output\", \"true\"], [\"width\", \"1\"]]]": {
+"ends": [
+[
+0,
+0,
+1,
+"in",
+0,
+"Add an output pin"
+]
+],
+"bounds": [
+0,
+-10,
+20,
+20
+]
+},
+"[\"wiring\", \"Tunnel\", [[\"facing\", \"east\"], [\"width\", \"1\"]]]": {
+"ends": [
+[
+0,
+0,
+1,
+"io",
+0,
+"null"
+]
+],
+"bounds": [
+-18,
+-11,
+19,
+22
+]
+},
+"[\"arith\", \"Adder\", [[\"width\", \"8\"]]]": {
+"ends": [
+[
+-40,
+-10,
+8,
+"in",
+0,
+"Input: one of the numbers to add"
+],
+[
+-40,
+10,
+8,
+"in",
+1,
+"Input: one of the numbers to add"
+],
+[
+0,
+0,
+8,
+"out",
+2,
+"Output: the sum of the inputs (plus carry in)"
+],
+[
+-20,
+-20,
+1,
+"in",
+3,
+"Carry In: if 1, an additional 1 is added to output"
+],
+[
+-20,
+20,
+1,
+"out",
+4,
+"Carry Out: 1 if the sum overflows the available bits"
+]
+],
+"bounds": [
+-40,
+-20,
+40,
+40
+]
+},
+"[\"wiring\", \"Constant\", [[\"facing\", \"south\"], [\"width\", \"1\"]]]": {
+"ends": [
+[
+0,
+0,
+1,
+"out",
+0,
+"null"
+]
+],
+"bounds": [
+-7,
+-16,
+14,
+16
+]
+},
+"[\"wiring\", \"Tunnel\", [[\"facing\", \"north\"], [\"width\", \"1\"]]]": {
+"ends": [
+[
+0,
+0,
+1,
+"io",
+0,
+"null"
+]
+],
+"bounds": [
+-8,
+0,
+16,
+24
+]
+},
+"[\"arith\", \"Subtractor\", [[\"width\", \"8\"]]]": {
+"ends": [
+[
+-40,
+-10,
+8,
+"in",
+0,
+"Minuend: the number from which to subtract"
+],
+[
+-40,
+10,
+8,
+"in",
+1,
+"Subtrahend: the number to subtract from the minuend"
+],
+[
+0,
+0,
+8,
+"out",
+2,
+"Output: the difference of the minuend and the subtrahend"
+],
+[
+-20,
+-20,
+1,
+"in",
+3,
+"Borrow In: if 1, output is decreased by 1"
+],
+[
+-20,
+20,
+1,
+"out",
+4,
+"Borrow Out: 1 if the difference yields a negative value"
+]
+],
+"bounds": [
+-40,
+-20,
+40,
+40
+]
+},
+"[\"gates\", \"AND Gate\", [[\"size\", \"30\"], [\"width\", \"8\"]]]": {
+"ends": [
+[
+0,
+0,
+8,
+"out",
+0,
+"null"
+],
+[
+-30,
+-10,
+8,
+"in",
+1,
+"null"
+],
+[
+-30,
+10,
+8,
+"in",
+2,
+"null"
+]
+],
+"bounds": [
+-30,
+-15,
+30,
+30
+]
+},
+"[\"wiring\", \"Tunnel\", [[\"facing\", \"east\"], [\"width\", \"2\"]]]": {
+"ends": [
+[
+0,
+0,
+2,
+"io",
+0,
+"null"
+]
+],
+"bounds": [
+-18,
+-11,
+19,
+22
+]
+},
+"[\"plexers\", \"Multiplexer\", [[\"select\", \"2\"], [\"width\", \"8\"]]]": {
+"ends": [
+[
+-40,
+-20,
+8,
+"in",
+0,
+"Input 0"
+],
+[
+-40,
+-10,
+8,
+"in",
+1,
+"Input 1"
+],
+[
+-40,
+0,
+8,
+"in",
+2,
+"Input 2"
+],
+[
+-40,
+10,
+8,
+"in",
+3,
+"Input 3"
+],
+[
+-20,
+20,
+2,
+"in",
+4,
+"Select: identifies which input becomes output"
+],
+[
+0,
+0,
+8,
+"out",
+5,
+"Output"
+]
+],
+"bounds": [
+-40,
+-30,
+40,
+60
+]
+},
+"[\"wiring\", \"Tunnel\", [[\"facing\", \"north\"], [\"width\", \"2\"]]]": {
+"ends": [
+[
+0,
+0,
+2,
+"io",
+0,
+"null"
+]
+],
+"bounds": [
+-8,
+0,
+16,
+24
+]
+},
+"[\"plexers\", \"Multiplexer\", [[\"select\", \"2\"], [\"width\", \"1\"]]]": {
+"ends": [
+[
+-40,
+-20,
+1,
+"in",
+0,
+"Input 0"
+],
+[
+-40,
+-10,
+1,
+"in",
+1,
+"Input 1"
+],
+[
+-40,
+0,
+1,
+"in",
+2,
+"Input 2"
+],
+[
+-40,
+10,
+1,
+"in",
+3,
+"Input 3"
+],
+[
+-20,
+20,
+2,
+"in",
+4,
+"Select: identifies which input becomes output"
+],
+[
+0,
+0,
+1,
+"out",
+5,
+"Output"
+]
+],
+"bounds": [
+-40,
+-30,
+40,
+60
+]
+},
+"[\"wiring\", \"Constant\", [[\"facing\", \"east\"], [\"width\", \"1\"]]]": {
+"ends": [
+[
+0,
+0,
+1,
+"out",
+0,
+"null"
+]
+],
+"bounds": [
+-14,
+-8,
+14,
+16
+]
+},
+"[\"arith\", \"Comparator\", [[\"mode\", \"unsigned\"], [\"width\", \"8\"]]]": {
+"ends": [
+[
+-40,
+-10,
+8,
+"in",
+0,
+"A: the number preceding the comparison operation"
+],
+[
+-40,
+10,
+8,
+"in",
+1,
+"B: the number following the comparison operation"
+],
+[
+0,
+-10,
+1,
+"out",
+2,
+"Greater: 1 if A is greater than B"
+],
+[
+0,
+0,
+1,
+"out",
+3,
+"Equal: 1 if A is equal to B"
+],
+[
+0,
+10,
+1,
+"out",
+4,
+"Less: 1 if A is less than B"
+]
+],
+"bounds": [
+-40,
+-20,
+40,
+40
+]
+},
+"[\"wiring\", \"Constant\", [[\"facing\", \"east\"], [\"width\", \"8\"]]]": {
+"ends": [
+[
+0,
+0,
+8,
+"out",
+0,
+"null"
+]
+],
+"bounds": [
+-21,
+-8,
+21,
+16
+]
+},
+"[\"wiring\", \"Splitter\", [[\"appear\", \"left\"], [\"bit0\", \"none\"], [\"bit1\", \"none\"], [\"bit2\", \"none\"], [\"bit3\", \"none\"], [\"bit4\", \"none\"], [\"bit5\", \"none\"], [\"bit6\", \"none\"], [\"bit7\", \"0\"], [\"fanout\", \"1\"], [\"incoming\", \"8\"]]]": {
+"ends": [
+[
+0,
+0,
+8,
+"io",
+0,
+""
+],
+[
+20,
+-10,
+1,
+"io",
+1,
+""
+]
+],
+"bounds": [
+0,
+-10,
+21,
+11
+]
+},
+"[\"wiring\", \"Pin\", [[\"facing\", \"east\"], [\"output\", \"false\"], [\"width\", \"2\"]]]": {
+"ends": [
+[
+0,
+0,
+2,
+"out",
+0,
+"Add an input pin"
+]
+],
+"bounds": [
+-20,
+-10,
+20,
+20
+]
+},
+"[\"wiring\", \"Tunnel\", [[\"facing\", \"west\"], [\"width\", \"2\"]]]": {
+"ends": [
+[
+0,
+0,
+2,
+"io",
+0,
+"null"
+]
+],
+"bounds": [
+0,
+-11,
+18,
+22
+]
+},
+"[\"gates\", \"AND Gate\", [[\"size\", \"30\"]]]": {
+"ends": [
+[
+0,
+0,
+1,
+"out",
+0,
+"null"
+],
+[
+-30,
+-10,
+1,
+"in",
+1,
+"null"
+],
+[
+-30,
+10,
+1,
+"in",
+2,
+"null"
+]
+],
+"bounds": [
+-30,
+-15,
+30,
+30
+]
+},
+"[\"gates\", \"NOT Gate\", [[\"size\", \"30\"]]]": {
+"ends": [
+[
+0,
+0,
+1,
+"out",
+0,
+"null"
+],
+[
+-30,
+0,
+1,
+"in",
+1,
+"null"
+]
+],
+"bounds": [
+-30,
+-9,
+30,
+18
+]
+},
+"[\"gates\", \"OR Gate\", [[\"size\", \"30\"]]]": {
+"ends": [
+[
+0,
+0,
+1,
+"out",
+0,
+"null"
+],
+[
+-30,
+-10,
+1,
+"in",
+1,
+"null"
+],
+[
+-30,
+10,
+1,
+"in",
+2,
+"null"
+]
+],
+"bounds": [
+-30,
+-15,
+30,
+30
+]
+},
+"[\"wiring\", \"Pin\", [[\"facing\", \"west\"], [\"output\", \"true\"], [\"width\", \"3\"]]]": {
+"ends": [
+[
+0,
+0,
+3,
+"in",
+0,
+"Add an output pin"
+]
+],
+"bounds": [
+0,
+-10,
+30,
+20
+]
+},
+"[\"wiring\", \"Tunnel\", [[\"facing\", \"east\"], [\"width\", \"3\"]]]": {
+"ends": [
+[
+0,
+0,
+3,
+"io",
+0,
+"null"
+]
+],
+"bounds": [
+-18,
+-11,
+19,
+22
+]
+},
+"[\"memory\", \"Counter\", [[\"appearance\", \"logisim_evolution\"], [\"max\", \"0x7\"], [\"width\", \"3\"]]]": {
+"ends": [
+[
+180,
+110,
+3,
+"out",
+0,
+"Output: current value of counter"
+],
+[
+0,
+110,
+3,
+"in",
+1,
+"Data: value to load into counter"
+],
+[
+0,
+80,
+1,
+"in",
+2,
+"Clock: value may update on trigger"
+],
+[
+0,
+20,
+1,
+"in",
+3,
+"Clear: when 1, resets to 0 asynchronously"
+],
+[
+0,
+30,
+1,
+"in",
+4,
+"Load: when 1, loads from data input"
+],
+[
+0,
+50,
+1,
+"in",
+5,
+"Up Down: when 1, counter increments, when 0, counter decrements"
+],
+[
+0,
+70,
+1,
+"in",
+6,
+"Enable: when 1, counter increments or decrements"
+],
+[
+180,
+50,
+1,
+"out",
+7,
+"Carry: is 1 when value reaches maximum (minimum if decrementing)"
+]
+],
+"bounds": [
+0,
+0,
+180,
+170
+]
+},
+"[\"wiring\", \"Constant\", [[\"facing\", \"east\"], [\"width\", \"3\"]]]": {
+"ends": [
+[
+0,
+0,
+3,
+"out",
+0,
+"null"
+]
+],
+"bounds": [
+-14,
+-8,
+14,
+16
+]
+},
+"[\"wiring\", \"Tunnel\", [[\"facing\", \"west\"], [\"width\", \"3\"]]]": {
+"ends": [
+[
+0,
+0,
+3,
+"io",
+0,
+"null"
+]
+],
+"bounds": [
+0,
+-11,
+18,
+22
+]
+},
+"[\"wiring\", \"Tunnel\", [[\"facing\", \"north\"], [\"width\", \"3\"]]]": {
+"ends": [
+[
+0,
+0,
+3,
+"io",
+0,
+"null"
+]
+],
+"bounds": [
+-8,
+0,
+16,
+24
+]
+},
+"[\"wiring\", \"Splitter\", [[\"appear\", \"left\"], [\"bit0\", \"0\"], [\"bit1\", \"1\"], [\"bit2\", \"2\"], [\"bit3\", \"3\"], [\"bit4\", \"4\"], [\"bit5\", \"5\"], [\"bit6\", \"6\"], [\"bit7\", \"7\"], [\"facing\", \"west\"], [\"fanout\", \"8\"], [\"incoming\", \"8\"], [\"spacing\", \"1\"]]]": {
+"ends": [
+[
+0,
+0,
+8,
+"io",
+0,
+""
+],
+[
+-20,
+10,
+1,
+"io",
+1,
+""
+],
+[
+-20,
+20,
+1,
+"io",
+2,
+""
+],
+[
+-20,
+30,
+1,
+"io",
+3,
+""
+],
+[
+-20,
+40,
+1,
+"io",
+4,
+""
+],
+[
+-20,
+50,
+1,
+"io",
+5,
+""
+],
+[
+-20,
+60,
+1,
+"io",
+6,
+""
+],
+[
+-20,
+70,
+1,
+"io",
+7,
+""
+],
+[
+-20,
+80,
+1,
+"io",
+8,
+""
+]
+],
+"bounds": [
+-20,
+0,
+21,
+81
+]
+},
+"[\"wiring\", \"Pin\", [[\"facing\", \"east\"], [\"output\", \"false\"], [\"width\", \"4\"]]]": {
+"ends": [
+[
+0,
+0,
+4,
+"out",
+0,
+"Add an input pin"
+]
+],
+"bounds": [
+-40,
+-10,
+40,
+20
+]
+},
+"[\"wiring\", \"Tunnel\", [[\"facing\", \"west\"], [\"width\", \"4\"]]]": {
+"ends": [
+[
+0,
+0,
+4,
+"io",
+0,
+"null"
+]
+],
+"bounds": [
+0,
+-11,
+18,
+22
+]
+},
+"[\"wiring\", \"Pin\", [[\"facing\", \"east\"], [\"output\", \"false\"], [\"width\", \"3\"]]]": {
+"ends": [
+[
+0,
+0,
+3,
+"out",
+0,
+"Add an input pin"
+]
+],
+"bounds": [
+-30,
+-10,
+30,
+20
+]
+},
+"[\"wiring\", \"Splitter\", [[\"appear\", \"left\"], [\"bit0\", \"0\"], [\"bit1\", \"0\"], [\"bit2\", \"0\"], [\"bit3\", \"1\"], [\"bit4\", \"1\"], [\"bit5\", \"1\"], [\"bit6\", \"1\"], [\"facing\", \"west\"], [\"fanout\", \"2\"], [\"incoming\", \"7\"], [\"spacing\", \"2\"]]]": {
+"ends": [
+[
+0,
+0,
+7,
+"io",
+0,
+""
+],
+[
+-20,
+10,
+3,
+"io",
+1,
+""
+],
+[
+-20,
+30,
+4,
+"io",
+2,
+""
+]
+],
+"bounds": [
+-20,
+0,
+21,
+31
+]
+},
+"[\"memory\", \"ROM\", [[\"addrWidth\", \"7\"], [\"dataWidth\", \"17\"]]]": {
+"ends": [
+[
+0,
+10,
+7,
+"in",
+0,
+"Address: location accessed in memory"
+],
+[
+240,
+60,
+17,
+"out",
+1,
+"Data: value loaded from address"
+]
+],
+"bounds": [
+0,
+0,
+240,
+400
+]
+},
+"[\"wiring\", \"Tunnel\", [[\"facing\", \"east\"], [\"width\", \"7\"]]]": {
+"ends": [
+[
+0,
+0,
+7,
+"io",
+0,
+"null"
+]
+],
+"bounds": [
+-18,
+-11,
+19,
+22
+]
+},
+"[\"wiring\", \"Tunnel\", [[\"facing\", \"south\"], [\"width\", \"17\"]]]": {
+"ends": [
+[
+0,
+0,
+17,
+"io",
+0,
+"null"
+]
+],
+"bounds": [
+-8,
+-24,
+16,
+25
+]
+},
+"[\"wiring\", \"Pin\", [[\"facing\", \"west\"], [\"output\", \"true\"], [\"width\", \"17\"]]]": {
+"ends": [
+[
+0,
+0,
+17,
+"in",
+0,
+"Add an output pin"
+]
+],
+"bounds": [
+0,
+-30,
+80,
+60
+]
+},
+"[\"wiring\", \"Tunnel\", [[\"facing\", \"east\"], [\"width\", \"17\"]]]": {
+"ends": [
+[
+0,
+0,
+17,
+"io",
+0,
+"null"
+]
+],
+"bounds": [
+-18,
+-11,
+19,
+22
+]
+},
+"[\"memory\", \"D Flip-Flop\", []]": {
+"ends": [
+[
+-10,
+10,
+1,
+"in",
+0,
+"null"
+],
+[
+-10,
+50,
+1,
+"in",
+1,
+"Clock: state updates on trigger"
+],
+[
+50,
+10,
+1,
+"out",
+2,
+"Current flip-flop state"
+],
+[
+50,
+50,
+1,
+"out",
+3,
+"Complement of current flip-flop state"
+],
+[
+20,
+60,
+1,
+"in",
+4,
+"Clear: When 1, pin state to 0 asynchronously"
+],
+[
+20,
+0,
+1,
+"in",
+5,
+"Preset: When 1, pin state to 1 asynchronously"
+]
+],
+"bounds": [
+-10,
+0,
+60,
+60
+]
+},
+"[\"wiring\", \"Splitter\", [[\"appear\", \"left\"], [\"bit0\", \"none\"], [\"bit1\", \"none\"], [\"bit2\", \"none\"], [\"bit3\", \"none\"], [\"bit4\", \"0\"], [\"bit5\", \"0\"], [\"bit6\", \"none\"], [\"bit7\", \"none\"], [\"fanout\", \"1\"], [\"incoming\", \"8\"]]]": {
+"ends": [
+[
+0,
+0,
+8,
+"io",
+0,
+""
+],
+[
+20,
+-10,
+2,
+"io",
+1,
+""
+]
+],
+"bounds": [
+0,
+-10,
+21,
+11
+]
+},
+"[\"wiring\", \"Splitter\", [[\"appear\", \"left\"], [\"bit0\", \"none\"], [\"bit1\", \"none\"], [\"bit2\", \"none\"], [\"bit3\", \"none\"], [\"bit4\", \"0\"], [\"bit5\", \"0\"], [\"bit6\", \"0\"], [\"bit7\", \"0\"], [\"fanout\", \"1\"], [\"incoming\", \"8\"]]]": {
+"ends": [
+[
+0,
+0,
+8,
+"io",
+0,
+""
+],
+[
+20,
+-10,
+4,
+"io",
+1,
+""
+]
+],
+"bounds": [
+0,
+-10,
+21,
+11
+]
+},
+"[\"\", \"TStateCounter\", []]": {
+"ends": [
+[
+-150,
+0,
+1,
+"in",
+0,
+"CLK"
+],
+[
+-150,
+20,
+1,
+"in",
+1,
+"RESET"
+],
+[
+-150,
+40,
+1,
+"in",
+2,
+"T_RESET"
+],
+[
+-150,
+60,
+1,
+"in",
+3,
+"HALT"
+],
+[
+0,
+0,
+3,
+"out",
+4,
+"T"
+],
+[
+0,
+20,
+8,
+"out",
+5,
+"TSTATE"
+]
+],
+"bounds": [
+-150,
+-11,
+151,
+102
+]
+},
+"[\"\", \"InstructionDecoderROM\", []]": {
+"ends": [
+[
+-200,
+0,
+4,
+"in",
+0,
+"OPCODE"
+],
+[
+-200,
+20,
+3,
+"in",
+1,
+"T"
+],
+[
+0,
+0,
+1,
+"out",
+2,
+"PC_OUT"
+],
+[
+0,
+20,
+1,
+"out",
+3,
+"PC_IN"
+],
+[
+0,
+40,
+1,
+"out",
+4,
+"PC_INC"
+],
+[
+0,
+60,
+1,
+"out",
+5,
+"ADDR_IN"
+],
+[
+0,
+80,
+1,
+"out",
+6,
+"RAM_OUT"
+],
+[
+0,
+100,
+1,
+"out",
+7,
+"RAM_IN"
+],
+[
+0,
+120,
+1,
+"out",
+8,
+"IR_IN"
+],
+[
+0,
+140,
+1,
+"out",
+9,
+"A_IN"
+],
+[
+0,
+160,
+1,
+"out",
+10,
+"A_OUT"
+],
+[
+0,
+180,
+1,
+"out",
+11,
+"B_IN"
+],
+[
+0,
+200,
+1,
+"out",
+12,
+"ALU_OUT"
+],
+[
+0,
+220,
+1,
+"out",
+13,
+"ALU_SUB"
+],
+[
+0,
+240,
+1,
+"out",
+14,
+"ALU_AND"
+],
+[
+0,
+260,
+1,
+"out",
+15,
+"FLAG_IN"
+],
+[
+0,
+280,
+1,
+"out",
+16,
+"DISP_IN"
+],
+[
+0,
+300,
+1,
+"out",
+17,
+"T_RESET"
+],
+[
+0,
+320,
+1,
+"out",
+18,
+"HALT"
+],
+[
+0,
+340,
+17,
+"out",
+19,
+"CW"
+]
+],
+"bounds": [
+-200,
+-11,
+201,
+382
+]
+},
+"[\"wiring\", \"Tunnel\", [[\"facing\", \"east\"], [\"width\", \"4\"]]]": {
+"ends": [
+[
+0,
+0,
+4,
+"io",
+0,
+"null"
+]
+],
+"bounds": [
+-18,
+-11,
+19,
+22
+]
+},
+"[\"wiring\", \"Tunnel\", [[\"facing\", \"west\"], [\"width\", \"17\"]]]": {
+"ends": [
+[
+0,
+0,
+17,
+"io",
+0,
+"null"
+]
+],
+"bounds": [
+0,
+-11,
+18,
+22
+]
+},
+"[\"\", \"JumpLogic\", []]": {
+"ends": [
+[
+-160,
+0,
+1,
+"in",
+0,
+"PC_IN"
+],
+[
+-160,
+20,
+1,
+"in",
+1,
+"PC_INC"
+],
+[
+-160,
+40,
+2,
+"in",
+2,
+"COND"
+],
+[
+-160,
+60,
+1,
+"in",
+3,
+"Z"
+],
+[
+-160,
+80,
+1,
+"in",
+4,
+"C"
+],
+[
+-160,
+100,
+1,
+"in",
+5,
+"S"
+],
+[
+0,
+0,
+1,
+"out",
+6,
+"PC_LOAD"
+],
+[
+0,
+20,
+1,
+"out",
+7,
+"PC_COUNT"
+],
+[
+0,
+40,
+1,
+"out",
+8,
+"TAKEN"
+]
+],
+"bounds": [
+-160,
+-11,
+161,
+142
+]
+},
+"[\"memory\", \"Counter\", [[\"appearance\", \"classic\"], [\"max\", \"0xff\"], [\"width\", \"8\"]]]": {
+"ends": [
+[
+0,
+0,
+8,
+"out",
+0,
+"Output: current value of counter"
+],
+[
+-30,
+0,
+8,
+"in",
+1,
+"Data: value to load into counter"
+],
+[
+-20,
+20,
+1,
+"in",
+2,
+"Clock: value may update on trigger"
+],
+[
+-10,
+20,
+1,
+"in",
+3,
+"Clear: when 1, resets to 0 asynchronously"
+],
+[
+-30,
+-10,
+1,
+"in",
+4,
+"Load: when 1, loads from data input"
+],
+[
+-20,
+-20,
+1,
+"in",
+5,
+"Up Down: when 1, counter increments, when 0, counter decrements"
+],
+[
+-30,
+10,
+1,
+"in",
+6,
+"Enable: when 1, counter increments or decrements"
+],
+[
+0,
+10,
+1,
+"out",
+7,
+"Carry: is 1 when value reaches maximum (minimum if decrementing)"
+]
+],
+"bounds": [
+-30,
+-20,
+30,
+40
+]
+},
+"[\"memory\", \"Counter\", [[\"appearance\", \"logisim_evolution\"], [\"max\", \"0xff\"], [\"width\", \"8\"]]]": {
+"ends": [
+[
+190,
+110,
+8,
+"out",
+0,
+"Output: current value of counter"
+],
+[
+0,
+110,
+8,
+"in",
+1,
+"Data: value to load into counter"
+],
+[
+0,
+80,
+1,
+"in",
+2,
+"Clock: value may update on trigger"
+],
+[
+0,
+20,
+1,
+"in",
+3,
+"Clear: when 1, resets to 0 asynchronously"
+],
+[
+0,
+30,
+1,
+"in",
+4,
+"Load: when 1, loads from data input"
+],
+[
+0,
+50,
+1,
+"in",
+5,
+"Up Down: when 1, counter increments, when 0, counter decrements"
+],
+[
+0,
+70,
+1,
+"in",
+6,
+"Enable: when 1, counter increments or decrements"
+],
+[
+190,
+50,
+1,
+"out",
+7,
+"Carry: is 1 when value reaches maximum (minimum if decrementing)"
+]
+],
+"bounds": [
+0,
+0,
+190,
+270
+]
+},
+"[\"memory\", \"Counter\", [[\"appearance\", \"classic\"], [\"max\", \"0xffff\"], [\"width\", \"16\"]]]": {
+"ends": [
+[
+0,
+0,
+16,
+"out",
+0,
+"Output: current value of counter"
+],
+[
+-30,
+0,
+16,
+"in",
+1,
+"Data: value to load into counter"
+],
+[
+-20,
+20,
+1,
+"in",
+2,
+"Clock: value may update on trigger"
+],
+[
+-10,
+20,
+1,
+"in",
+3,
+"Clear: when 1, resets to 0 asynchronously"
+],
+[
+-30,
+-10,
+1,
+"in",
+4,
+"Load: when 1, loads from data input"
+],
+[
+-20,
+-20,
+1,
+"in",
+5,
+"Up Down: when 1, counter increments, when 0, counter decrements"
+],
+[
+-30,
+10,
+1,
+"in",
+6,
+"Enable: when 1, counter increments or decrements"
+],
+[
+0,
+10,
+1,
+"out",
+7,
+"Carry: is 1 when value reaches maximum (minimum if decrementing)"
+]
+],
+"bounds": [
+-30,
+-20,
+30,
+40
+]
+},
+"[\"memory\", \"RAM\", [[\"addrWidth\", \"8\"], [\"appearance\", \"logisim_evolution\"], [\"asyncread\", \"true\"], [\"dataWidth\", \"8\"], [\"type\", \"nonvolatile\"]]]": {
+"ends": [
+[
+0,
+10,
+8,
+"in",
+0,
+"Address: location accessed in memory"
+],
+[
+240,
+90,
+8,
+"out",
+1,
+"Data: value loaded from address"
+],
+[
+0,
+90,
+8,
+"in",
+2,
+"Input: value to be stored at address"
+],
+[
+0,
+60,
+1,
+"in",
+3,
+"Load: if 1, load memory to output"
+],
+[
+0,
+50,
+1,
+"in",
+4,
+"Store: if 1, store input to memory"
+],
+[
+0,
+70,
+1,
+"in",
+5,
+"Clock: memory value updates on rise from 0 to 1"
+]
+],
+"bounds": [
+0,
+0,
+240,
+250
+]
+},
+"[\"memory\", \"RAM\", [[\"addrWidth\", \"8\"], [\"appearance\", \"classic\"], [\"asyncread\", \"true\"], [\"dataWidth\", \"8\"], [\"type\", \"nonvolatile\"]]]": {
+"ends": [
+[
+0,
+10,
+8,
+"in",
+0,
+"Address: location accessed in memory"
+],
+[
+240,
+90,
+8,
+"out",
+1,
+"Data: value loaded from address"
+],
+[
+0,
+90,
+8,
+"in",
+2,
+"Input: value to be stored at address"
+],
+[
+0,
+60,
+1,
+"in",
+3,
+"Load: if 1, load memory to output"
+],
+[
+0,
+50,
+1,
+"in",
+4,
+"Store: if 1, store input to memory"
+],
+[
+0,
+70,
+1,
+"in",
+5,
+"Clock: memory value updates on rise from 0 to 1"
+]
+],
+"bounds": [
+0,
+0,
+240,
+154
+]
+},
+"[\"wiring\", \"Splitter\", [[\"appear\", \"left\"], [\"bit0\", \"0\"], [\"bit1\", \"0\"], [\"bit2\", \"0\"], [\"bit3\", \"0\"], [\"bit4\", \"1\"], [\"bit5\", \"1\"], [\"bit6\", \"1\"], [\"bit7\", \"1\"], [\"facing\", \"east\"], [\"fanout\", \"2\"], [\"incoming\", \"8\"], [\"spacing\", \"2\"]]]": {
+"ends": [
+[
+0,
+0,
+8,
+"io",
+0,
+""
+],
+[
+20,
+-30,
+4,
+"io",
+1,
+""
+],
+[
+20,
+-10,
+4,
+"io",
+2,
+""
+]
+],
+"bounds": [
+0,
+-30,
+21,
+31
+]
+},
+"[\"wiring\", \"Splitter\", [[\"appear\", \"left\"], [\"bit0\", \"0\"], [\"bit1\", \"1\"], [\"bit2\", \"2\"], [\"facing\", \"east\"], [\"fanout\", \"3\"], [\"incoming\", \"3\"], [\"spacing\", \"2\"]]]": {
+"ends": [
+[
+0,
+0,
+3,
+"io",
+0,
+""
+],
+[
+20,
+-50,
+1,
+"io",
+1,
+""
+],
+[
+20,
+-30,
+1,
+"io",
+2,
+""
+],
+[
+20,
+-10,
+1,
+"io",
+3,
+""
+]
+],
+"bounds": [
+0,
+-50,
+21,
+51
+]
+},
+"[\"wiring\", \"Splitter\", [[\"appear\", \"left\"], [\"bit0\", \"0\"], [\"bit1\", \"1\"], [\"bit2\", \"2\"], [\"facing\", \"west\"], [\"fanout\", \"3\"], [\"incoming\", \"3\"], [\"spacing\", \"2\"]]]": {
+"ends": [
+[
+0,
+0,
+3,
+"io",
+0,
+""
+],
+[
+-20,
+10,
+1,
+"io",
+1,
+""
+],
+[
+-20,
+30,
+1,
+"io",
+2,
+""
+],
+[
+-20,
+50,
+1,
+"io",
+3,
+""
+]
+],
+"bounds": [
+-20,
+0,
+21,
+51
+]
+},
+"[\"wiring\", \"Tunnel\", [[\"facing\", \"south\"], [\"width\", \"1\"]]]": {
+"ends": [
+[
+0,
+0,
+1,
+"io",
+0,
+"null"
+]
+],
+"bounds": [
+-8,
+-24,
+16,
+25
+]
+},
+"[\"memory\", \"RAM\", [[\"addrWidth\", \"8\"], [\"appearance\", \"logisim_evolution\"], [\"asyncread\", \"true\"], [\"dataWidth\", \"8\"], [\"labelvisible\", \"true\"], [\"type\", \"nonvolatile\"]]]": {
+"ends": [
+[
+0,
+10,
+8,
+"in",
+0,
+"Address: location accessed in memory"
+],
+[
+240,
+90,
+8,
+"out",
+1,
+"Data: value loaded from address"
+],
+[
+0,
+90,
+8,
+"in",
+2,
+"Input: value to be stored at address"
+],
+[
+0,
+60,
+1,
+"in",
+3,
+"Load: if 1, load memory to output"
+],
+[
+0,
+50,
+1,
+"in",
+4,
+"Store: if 1, store input to memory"
+],
+[
+0,
+70,
+1,
+"in",
+5,
+"Clock: memory value updates on rise from 0 to 1"
+]
+],
+"bounds": [
+0,
+0,
+240,
+250
+]
+},
+"[\"\", \"ALU\", []]": {
+"ends": [
+[
+-120,
+0,
+8,
+"in",
+0,
+"A"
+],
+[
+-120,
+20,
+8,
+"in",
+1,
+"B"
+],
+[
+-120,
+40,
+1,
+"in",
+2,
+"SUB"
+],
+[
+-120,
+60,
+1,
+"in",
+3,
+"AND"
+],
+[
+0,
+0,
+8,
+"out",
+4,
+"RESULT"
+],
+[
+0,
+20,
+1,
+"out",
+5,
+"C"
+],
+[
+0,
+40,
+1,
+"out",
+6,
+"Z"
+],
+[
+0,
+60,
+1,
+"out",
+7,
+"S"
+]
+],
+"bounds": [
+-120,
+-11,
+121,
+102
+]
+},
+"[\"gates\", \"Controlled Buffer\", [[\"control\", \"left\"], [\"facing\", \"west\"], [\"width\", \"8\"]]]": {
+"ends": [
+[
+0,
+0,
+8,
+"out",
+0,
+"null"
+],
+[
+20,
+0,
+8,
+"in",
+1,
+"null"
+],
+[
+10,
+10,
+1,
+"in",
+2,
+"null"
+]
+],
+"bounds": [
+0,
+-10,
+20,
+20
+]
+},
+"[\"wiring\", \"Splitter\", [[\"appear\", \"left\"], [\"bit0\", \"0\"], [\"bit1\", \"0\"], [\"bit2\", \"0\"], [\"bit3\", \"0\"], [\"bit4\", \"1\"], [\"bit5\", \"1\"], [\"bit6\", \"1\"], [\"bit7\", \"1\"], [\"fanout\", \"2\"], [\"incoming\", \"8\"], [\"spacing\", \"2\"]]]": {
+"ends": [
+[
+0,
+0,
+8,
+"io",
+0,
+""
+],
+[
+20,
+-30,
+4,
+"io",
+1,
+""
+],
+[
+20,
+-10,
+4,
+"io",
+2,
+""
+]
+],
+"bounds": [
+0,
+-30,
+21,
+31
+]
+},
+"[\"wiring\", \"Tunnel\", [[\"facing\", \"north\"], [\"width\", \"8\"]]]": {
+"ends": [
+[
+0,
+0,
+8,
+"io",
+0,
+"null"
+]
+],
+"bounds": [
+-8,
+0,
+16,
+24
+]
+},
+"[\"wiring\", \"Tunnel\", [[\"facing\", \"north\"], [\"width\", \"4\"]]]": {
+"ends": [
+[
+0,
+0,
+4,
+"io",
+0,
+"null"
+]
+],
+"bounds": [
+-8,
+0,
+16,
+24
+]
+},
+"[\"wiring\", \"Splitter\", [[\"appear\", \"left\"], [\"bit0\", \"0\"], [\"bit1\", \"1\"], [\"bit2\", \"2\"], [\"fanout\", \"3\"], [\"incoming\", \"3\"], [\"spacing\", \"2\"]]]": {
+"ends": [
+[
+0,
+0,
+3,
+"io",
+0,
+""
+],
+[
+20,
+-50,
+1,
+"io",
+1,
+""
+],
+[
+20,
+-30,
+1,
+"io",
+2,
+""
+],
+[
+20,
+-10,
+1,
+"io",
+3,
+""
+]
+],
+"bounds": [
+0,
+-50,
+21,
+51
+]
+},
+"[\"\", \"ControlUnit\", []]": {
+"ends": [
+[
+-150,
+0,
+8,
+"in",
+0,
+"IR"
+],
+[
+-150,
+20,
+1,
+"in",
+1,
+"C"
+],
+[
+-150,
+40,
+1,
+"in",
+2,
+"Z"
+],
+[
+-150,
+60,
+1,
+"in",
+3,
+"S"
+],
+[
+-150,
+80,
+1,
+"in",
+4,
+"CLK"
+],
+[
+-150,
+100,
+1,
+"in",
+5,
+"RESET"
+],
+[
+0,
+0,
+1,
+"out",
+6,
+"PC_OUT"
+],
+[
+0,
+20,
+1,
+"out",
+7,
+"PC_LOAD"
+],
+[
+0,
+40,
+1,
+"out",
+8,
+"PC_COUNT"
+],
+[
+0,
+60,
+1,
+"out",
+9,
+"ADDR_IN"
+],
+[
+0,
+80,
+1,
+"out",
+10,
+"RAM_OUT"
+],
+[
+0,
+100,
+1,
+"out",
+11,
+"RAM_IN"
+],
+[
+0,
+120,
+1,
+"out",
+12,
+"IR_IN"
+],
+[
+0,
+140,
+1,
+"out",
+13,
+"A_IN"
+],
+[
+0,
+160,
+1,
+"out",
+14,
+"A_OUT"
+],
+[
+0,
+180,
+1,
+"out",
+15,
+"B_IN"
+],
+[
+0,
+200,
+1,
+"out",
+16,
+"ALU_OUT"
+],
+[
+0,
+220,
+1,
+"out",
+17,
+"ALU_SUB"
+],
+[
+0,
+240,
+1,
+"out",
+18,
+"ALU_AND"
+],
+[
+0,
+260,
+1,
+"out",
+19,
+"FLAG_IN"
+],
+[
+0,
+280,
+1,
+"out",
+20,
+"DISP_IN"
+],
+[
+0,
+300,
+1,
+"out",
+21,
+"T_RESET"
+],
+[
+0,
+320,
+1,
+"out",
+22,
+"HALT"
+],
+[
+0,
+340,
+3,
+"out",
+23,
+"T"
+],
+[
+0,
+360,
+8,
+"out",
+24,
+"TSTATE"
+],
+[
+0,
+380,
+17,
+"out",
+25,
+"CW"
+],
+[
+0,
+400,
+1,
+"out",
+26,
+"TAKEN"
+]
+],
+"bounds": [
+-150,
+-11,
+151,
+442
+]
+},
+"[\"\", \"ClockControl\", []]": {
+"ends": [
+[
+-150,
+0,
+1,
+"in",
+0,
+"CLK"
+],
+[
+-150,
+20,
+1,
+"in",
+1,
+"RUN"
+],
+[
+-150,
+40,
+1,
+"in",
+2,
+"STEP"
+],
+[
+-150,
+60,
+1,
+"in",
+3,
+"HALT"
+],
+[
+-150,
+80,
+1,
+"in",
+4,
+"RESET"
+],
+[
+0,
+0,
+1,
+"out",
+5,
+"CPU_CLK"
+],
+[
+0,
+20,
+1,
+"out",
+6,
+"HALTED"
+]
+],
+"bounds": [
+-150,
+-11,
+151,
+122
+]
+},
+"[\"wiring\", \"Pin\", [[\"facing\", \"east\"], [\"width\", \"1\"]]]": {
+"ends": [
+[
+0,
+0,
+1,
+"out",
+0,
+"Add an input pin"
+]
+],
+"bounds": [
+-20,
+-10,
+20,
+20
+]
+},
+"[\"wiring\", \"Constant\", [[\"facing\", \"east\"], [\"width\", \"16\"]]]": {
+"ends": [
+[
+0,
+0,
+16,
+"out",
+0,
+"null"
+]
+],
+"bounds": [
+-35,
+-8,
+35,
+16
+]
+},
+"[\"wiring\", \"Tunnel\", [[\"facing\", \"west\"]]]": {
+"ends": [
+[
+0,
+0,
+1,
+"io",
+0,
+"null"
+]
+],
+"bounds": [
+0,
+-11,
+18,
+22
+]
+},
+"[\"wiring\", \"Tunnel\", [[\"facing\", \"west\"], [\"width\", \"16\"]]]": {
+"ends": [
+[
+0,
+0,
+16,
+"io",
+0,
+"null"
+]
+],
+"bounds": [
+0,
+-11,
+18,
+22
+]
+},
+"[\"wiring\", \"Pin\", [[\"facing\", \"west\"], [\"output\", \"true\"], [\"width\", \"16\"]]]": {
+"ends": [
+[
+0,
+0,
+16,
+"in",
+0,
+"Add an output pin"
+]
+],
+"bounds": [
+0,
+-10,
+40,
+20
+]
+},
+"[\"wiring\", \"Tunnel\", [[\"facing\", \"east\"], [\"width\", \"16\"]]]": {
+"ends": [
+[
+0,
+0,
+16,
+"io",
+0,
+"null"
+]
+],
+"bounds": [
+-18,
+-11,
+19,
+22
+]
+},
+"[\"wiring\", \"Constant\", [[\"facing\", \"north\"], [\"width\", \"1\"]]]": {
+"ends": [
+[
+0,
+0,
+1,
+"out",
+0,
+"null"
+]
+],
+"bounds": [
+-7,
+0,
+14,
+16
+]
+},
+"[\"wiring\", \"Constant\", [[\"facing\", \"west\"], [\"width\", \"1\"]]]": {
+"ends": [
+[
+0,
+0,
+1,
+"out",
+0,
+"null"
+]
+],
+"bounds": [
+0,
+-8,
+14,
+16
+]
+},
+"[\"wiring\", \"Tunnel\", [[\"facing\", \"west\"], [\"width\", \"7\"]]]": {
+"ends": [
+[
+0,
+0,
+7,
+"io",
+0,
+"null"
+]
+],
+"bounds": [
+0,
+-11,
+18,
+22
+]
+}
+}

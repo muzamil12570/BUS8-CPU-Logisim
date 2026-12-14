@@ -1,0 +1,4 @@
+prog1_add: Logisim cycles=24 instrs=6 A=42 FLAGS(SZC)=000 OUT=42 -> PASS
+prog2_countdown: Logisim cycles=78 instrs=22 A=0 FLAGS(SZC)=010 OUT=1 -> PASS
+prog3_flags: Logisim cycles=29 instrs=8 A=200 FLAGS(SZC)=101 OUT=200 -> PASS
+ALL PROGRAMS PASS (cycle-exact match with reference model)

@@ -1,0 +1,17 @@
+=== circuit main  comps=169 wires=164
+  UNCONNECTED Counter 'PC' @(420,60) end7 at (610,110)
+  UNCONNECTED Counter 'CYCLE_CNT' @(1700,1120) end7 at (1700,1130)
+  UNCONNECTED Counter 'INSTR_CNT' @(1700,1260) end7 at (1700,1270)
+  DANGLING wire end (760,40)
+  DANGLING wire end (760,1000)
+=== circuit ALU  comps=67 wires=41
+  UNCONNECTED Comparator '' @(600,430) end2 at (600,420)
+  UNCONNECTED Comparator '' @(600,430) end4 at (600,440)
+=== circuit ControlUnit  comps=101 wires=66
+=== circuit TStateCounter  comps=30 wires=25
+  UNCONNECTED Counter 'TCOUNT' @(300,100) end7 at (480,150)
+=== circuit InstructionDecoderROM  comps=52 wires=28
+=== circuit JumpLogic  comps=45 wires=26
+=== circuit ClockControl  comps=37 wires=23
+  UNCONNECTED D Flip-Flop 'HALT_FF' @(600,360) end3 at (650,410)
+PROBLEMS 9

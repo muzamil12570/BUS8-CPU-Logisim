@@ -1,0 +1,4 @@
+prog1_add: display=[42] cycles=24 instr=6 CPI=4.00 A=42 C=0 Z=0 S=0 -> PASS
+prog2_countdown: display=[5, 4, 3, 2, 1] cycles=78 instr=22 CPI=3.55 A=0 C=0 Z=1 S=0 -> PASS
+prog3_flags: display=[200] cycles=29 instr=8 CPI=3.62 A=200 C=1 Z=0 S=1 -> PASS
+ALL PASS
